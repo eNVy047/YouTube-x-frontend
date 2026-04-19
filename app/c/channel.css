@@ -1,0 +1,184 @@
+.channel-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.channel-hero {
+  position: relative;
+  width: 100%;
+}
+
+.channel-cover {
+  width: 100%;
+  height: 280px;
+  background: #e2e8f0;
+}
+
+.channel-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.channel-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.channel-header {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  margin-top: -60px;
+  position: relative;
+  z-index: 10;
+}
+
+.channel-avatar-big {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: white;
+  padding: 4px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.channel-avatar-big img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.channel-meta {
+  padding-bottom: 12px;
+  flex: 1;
+}
+
+.channel-meta h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.channel-handle-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+.channel-stats-pills {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.stat-pill {
+  background: white;
+  padding: 8px 16px;
+  border-radius: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+}
+
+.channel-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.btn-subscribe {
+  padding: 12px 32px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  min-width: 160px;
+}
+
+.btn-subscribe.unsubscribed {
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.25);
+}
+
+.btn-subscribe.subscribed {
+  background: rgba(0, 0, 0, 0.05);
+  color: #334155;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.btn-subscribe:hover {
+  transform: translateY(-2px);
+}
+
+.btn-subscribe.unsubscribed:hover {
+  background: #1e293b;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.35);
+}
+
+.btn-subscribe:active {
+  transform: translateY(0);
+}
+
+.channel-tabs {
+  margin-top: 40px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 32px;
+}
+
+.tab-item {
+  padding: 12px 4px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #64748b;
+  position: relative;
+  cursor: pointer;
+}
+
+.tab-item.active {
+  color: #0f172a;
+}
+
+.tab-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #0f172a;
+  border-radius: 3px 3px 0 0;
+}
+
+@media (max-width: 768px) {
+  .channel-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: -80px;
+  }
+  
+  .channel-meta h1 {
+    font-size: 1.8rem;
+  }
+  
+  .channel-handle-row {
+     justify-content: center;
+  }
+  
+  .channel-stats-pills {
+    justify-content: center;
+  }
+}
